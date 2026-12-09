@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syed Builds | Hi-Tech Traders - Banjara Hills, Hyderabad</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    html { scroll-behavior: smooth; }
+    .hero-bg {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #b45309 100%);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+  <!-- Top Info Bar -->
+  <div class="bg-amber-600 text-white text-xs sm:text-sm py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+      <a href="https://www.google.com/maps/search/?api=1&query=Hi-Tech+Traders+Banjara+Hills+Hyderabad" target="_blank" rel="noopener noreferrer" class="hover:underline">
+        <i class="fa-solid fa-location-dot mr-1"></i> Hi-Tech Traders, Banjara Hills, Hyderabad
+      </a>
+      <div class="flex flex-wrap items-center gap-3 font-semibold">
+        <a href="https://wa.me/918332082360" target="_blank" rel="noopener noreferrer" class="hover:underline">
+          <i class="fa-brands fa-whatsapp mr-1"></i> +91 83320 82360
+        </a>
+        <span class="hidden sm:inline opacity-60">|</span>
+        <a href="tel:+919652391127" class="hover:underline">
+          <i class="fa-solid fa-phone mr-1 text-xs"></i> +91 96523 91127
+        </a>
+        <span class="hidden md:inline opacity-60">|</span>
+        <a href="tel:+919393300380" class="hidden md:inline hover:underline">
+          +91 93933 00380
+        </a>
+        <span class="hidden lg:inline opacity-60">|</span>
+        <a href="tel:+919885901225" class="hidden lg:inline hover:underline">
+          +91 98859 01225
+        </a>
+        <span class="hidden xl:inline opacity-60">|</span>
+        <a href="https://whatsapp.com/channel/0029Vb9GhvcI7BeCHFpbY23w" target="_blank" rel="noopener noreferrer" class="hidden xl:inline hover:underline">
+          <i class="fa-solid fa-bullhorn mr-1"></i> WhatsApp Channel
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="bg-white shadow-sm sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <div>
+        <a href="#" class="text-2xl font-extrabold tracking-tight text-slate-900">
+          SYED <span class="text-amber-600">BUILDS</span>
+        </a>
+        <p class="text-xs text-slate-500 font-medium">Powered by Hi-Tech Traders • Banjara Hills</p>
+      </div>
+
+      <nav class="hidden md:flex space-x-8 font-medium text-slate-700">
+        <a href="#products" class="hover:text-amber-600 transition">Products</a>
+        <a href="#categories" class="hover:text-amber-600 transition">Categories</a>
+        <a href="#about" class="hover:text-amber-600 transition">About Us</a>
+        <a href="#contact" class="hover:text-amber-600 transition">Location</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button onclick="toggleCart()" class="relative bg-slate-100 hover:bg-slate-200 text-slate-800 px-3 py-2 rounded-lg font-medium transition flex items-center gap-2">
+          <i class="fa-solid fa-clipboard-list text-amber-600"></i>
+          <span class="hidden sm:inline">Quote List</span>
+          <span id="cart-count" class="bg-amber-600 text-white text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+        </button>
+        <a href="https://whatsapp.com/channel/0029Vb9GhvcI7BeCHFpbY23w" target="_blank" rel="noopener noreferrer"
+           class="bg-emerald-700 hover:bg-emerald-800 text-white px-3.5 py-2 rounded-lg font-semibold text-sm transition hidden lg:flex items-center gap-2 shadow-sm">
+          <i class="fa-solid fa-bullhorn"></i>
+          <span>Channel</span>
+        </a>
+        <a href="https://wa.me/918332082360?text=Hello%20Syed%20Builds%20(Hi-Tech%20Traders),%20I%20need%20a%20quote%20for%20construction%20and%20painting%20materials." target="_blank" rel="noopener noreferrer"
+           class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg font-semibold text-sm transition flex items-center gap-2 shadow-sm">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          <span class="hidden sm:inline">WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-bg text-white py-16 sm:py-24 px-4">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="inline-block bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+          RETAIL & WHOLESALE HARDWARE SUPPLY
+        </span>
+        <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight mb-4">
+          Quality Paints, Cement & Hardware in <span class="text-amber-400">Banjara Hills</span>
+        </h1>
+        <p class="text-slate-300 text-lg mb-8">
+          Complete building and painting solutions at <strong>Hi-Tech Traders</strong>. From bulk cement bags and wall putties to premium paints, rollers, thinners, wood polishes, and masonry tools.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#products" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-6 py-3 rounded-lg transition shadow-lg">
+            Browse Catalog
+          </a>
+          <a href="https://wa.me/918332082360?text=Hello%20Hi-Tech%20Traders,%20please%20share%20today's%20cement%20and%20paint%20rates." target="_blank" rel="noopener noreferrer"
+             class="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold px-6 py-3 rounded-lg transition flex items-center gap-2">
+            <i class="fa-brands fa-whatsapp text-green-400 text-xl"></i> Ask Today's Rates
+          </a>
+          <a href="https://whatsapp.com/channel/0029Vb9GhvcI7BeCHFpbY23w" target="_blank" rel="noopener noreferrer"
+             class="bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-400/40 text-emerald-200 font-semibold px-5 py-3 rounded-lg transition flex items-center gap-2">
+            <i class="fa-solid fa-bullhorn text-emerald-300"></i> Join WhatsApp Channel
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Highlights Card -->
+      <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 sm:p-8">
+        <h3 class="text-xl font-bold mb-4 text-amber-300">Why Contractors & Homeowners Choose Us</h3>
+        <ul class="space-y-4 text-slate-200">
+          <li class="flex items-start gap-3">
+            <i class="fa-solid fa-circle-check text-green-400 mt-1"></i>
+            <span><strong>100% Genuine Brands:</strong> Direct stock of top-grade cement, primers, emulsions, and solvents.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <i class="fa-solid fa-circle-check text-green-400 mt-1"></i>
+            <span><strong>Complete Painting Kit Under One Roof:</strong> Brushes, rollers, masking tapes, sandpaper, turpentine, and thinners.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <i class="fa-solid fa-circle-check text-green-400 mt-1"></i>
+            <span><strong>Fast Local Dispatch:</strong> Quick delivery across Banjara Hills, Jubilee Hills, Mehdipatnam, and central Hyderabad.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <i class="fa-solid fa-circle-check text-green-400 mt-1"></i>
+            <span><strong>Contractor & Bulk Pricing:</strong> Special wholesale rates for site engineers, painters, and bulk orders.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category Quick Filter Section -->
+  <section id="categories" class="max-w-7xl mx-auto px-4 pt-14 pb-6">
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+      <div>
+        <h2 class="text-3xl font-bold text-slate-900">Product Catalog</h2>
+        <p class="text-slate-600">Select items to build an instant WhatsApp inquiry list or message us directly.</p>
+      </div>
+
+      <!-- Search Box -->
+      <div class="relative w-full md:w-80">
+        <input type="text" id="searchInput" onkeyup="filterProducts()" placeholder="Search cement, brushes, thinner..."
+               class="w-full pl-10 pr-4 py-2.5 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 bg-white" />
+        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3.5 text-slate-400"></i>
+      </div>
+    </div>
+
+    <!-- Filter Pills -->
+    <div class="flex flex-wrap gap-2 mb-8" id="category-buttons">
+      <button onclick="setCategory('All')" class="cat-btn active bg-slate-900 text-white px-4 py-2 rounded-full text-sm font-semibold transition">All Products</button>
+      <button onclick="setCategory('Cement & Masonry')" class="cat-btn bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 px-4 py-2 rounded-full text-sm font-semibold transition">Cement & Masonry</button>
+      <button onclick="setCategory('Paints & Putty')" class="cat-btn bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 px-4 py-2 rounded-full text-sm font-semibold transition">Paints & Putty</button>
+      <button onclick="setCategory('Painting Tools')" class="cat-btn bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 px-4 py-2 rounded-full text-sm font-semibold transition">Brushes & Rollers</button>
+      <button onclick="setCategory('Thinners & Polish')" class="cat-btn bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 px-4 py-2 rounded-full text-sm font-semibold transition">Turpentine, Thinners & Polish</button>
+      <button onclick="setCategory('Nails & Cement Tools')" class="cat-btn bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 px-4 py-2 rounded-full text-sm font-semibold transition">Nails & Cement Tools</button>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="products" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+      <!-- Products injected via JavaScript -->
+    </div>
+  </section>
+
+  <!-- About & Location Section -->
+  <section id="about" class="bg-white border-t border-slate-200 mt-16 py-16 px-4">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="text-amber-600 font-bold uppercase tracking-wider text-sm">About Syed Builds</span>
+        <h2 class="text-3xl font-bold text-slate-900 mt-1 mb-4">Hi-Tech Traders — Your Trusted Hardware Partner</h2>
+        <p class="text-slate-600 leading-relaxed mb-4">
+          Located in the heart of <strong>Banjara Hills, Hyderabad</strong>, <strong>Hi-Tech Traders</strong> (online storefront: <strong>Syed Builds</strong>) supplies high-grade construction, painting, and hardware materials for residential projects, commercial sites, and professional contractors.
+        </p>
+        <p class="text-slate-600 leading-relaxed mb-6">
+          Whether you need a single tin of wood polish, a bundle of wire nails, painting rollers, or full-load cement bags delivered to your site, we guarantee transparent pricing and reliable stock.
+        </p>
+        <div class="grid grid-cols-2 gap-4 pt-2">
+          <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <p class="text-2xl font-extrabold text-amber-600">Retail & Bulk</p>
+            <p class="text-sm text-slate-600">Flexible quantities for every project</p>
+          </div>
+          <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <p class="text-2xl font-extrabold text-amber-600">Same-Day</p>
+            <p class="text-sm text-slate-600">Quick dispatch in Banjara Hills</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Store Contact Card -->
+      <div id="contact" class="bg-slate-900 text-white rounded-2xl p-8 shadow-xl">
+        <h3 class="text-2xl font-bold mb-6">Visit or Contact Our Store</h3>
+        <div class="space-y-5">
+          <div class="flex items-start gap-4">
+            <div class="bg-amber-500/20 text-amber-400 p-3 rounded-lg">
+              <i class="fa-solid fa-location-dot text-xl"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg">Syed Builds (Hi-Tech Traders)</h4>
+              <p class="text-slate-300 text-sm">Banjara Hills, Hyderabad, Telangana, India</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Hi-Tech+Traders+Banjara+Hills+Hyderabad" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 text-amber-400 hover:text-amber-300 text-xs font-semibold mt-1.5">
+                <i class="fa-solid fa-diamond-turn-right"></i> Open in Google Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="bg-green-500/20 text-green-400 p-3 rounded-lg">
+              <i class="fa-brands fa-whatsapp text-xl"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg">WhatsApp & Primary Desk</h4>
+              <p class="text-slate-300 text-sm">+91 83320 82360</p>
+              <a href="https://whatsapp.com/channel/0029Vb9GhvcI7BeCHFpbY23w" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 text-xs font-semibold mt-1.5">
+                <i class="fa-solid fa-bullhorn"></i> Follow Our WhatsApp Channel
+              </a>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="bg-amber-500/20 text-amber-400 p-3 rounded-lg">
+              <i class="fa-solid fa-phone-volume text-xl"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg">Store & Dispatch Helplines</h4>
+              <div class="text-slate-300 text-sm space-y-1 mt-1">
+                <p><a href="tel:+919652391127" class="hover:text-amber-400 transition">+91 96523 91127</a></p>
+                <p><a href="tel:+919393300380" class="hover:text-amber-400 transition">+91 93933 00380</a></p>
+                <p><a href="tel:+919885901225" class="hover:text-amber-400 transition">+91 98859 01225</a></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="bg-blue-500/20 text-blue-400 p-3 rounded-lg">
+              <i class="fa-solid fa-clock text-xl"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg">Store Timings</h4>
+              <p class="text-slate-300 text-sm">Monday – Saturday: 9:00 AM – 9:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <a href="https://wa.me/918332082360?text=Hello%20Syed%20Builds%20(Hi-Tech%20Traders),%20I%20would%20like%20to%20inquire%20about%20materials." target="_blank" rel="noopener noreferrer"
+             class="bg-green-600 hover:bg-green-700 text-white text-center font-bold py-3 px-4 rounded-xl transition">
+            <i class="fa-brands fa-whatsapp mr-2"></i> Chat on WhatsApp
+          </a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Hi-Tech+Traders+Banjara+Hills+Hyderabad" target="_blank" rel="noopener noreferrer"
+             class="bg-amber-600 hover:bg-amber-500 text-white text-center font-bold py-3 px-4 rounded-xl transition">
+            <i class="fa-solid fa-location-dot mr-2"></i> Google Maps
+          </a>
+          <a href="https://whatsapp.com/channel/0029Vb9GhvcI7BeCHFpbY23w" target="_blank" rel="noopener noreferrer"
+             class="bg-emerald-700 hover:bg-emerald-800 text-white text-center font-bold py-3 px-4 rounded-xl transition">
+            <i class="fa-solid fa-bullhorn mr-2"></i> WhatsApp Channel
+          </a>
+          <a href="tel:+919652391127"
+             class="bg-white/10 hover:bg-white/20 text-white text-center font-bold py-3 px-4 rounded-xl transition">
+            <i class="fa-solid fa-phone mr-2"></i> Call Store
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-8 px-4 text-center text-sm">
+    <p class="font-semibold text-white mb-1">Syed Builds • Hi-Tech Traders</p>
+    <p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Hi-Tech+Traders+Banjara+Hills+Hyderabad" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition">
+        <i class="fa-solid fa-location-dot text-amber-500 mr-1"></i> Banjara Hills, Hyderabad (View on Google Maps)
+      </a>
+    </p>
+    <p class="mt-1">WhatsApp: +91 83320 82360 | Call: +91 96523 91127 / +91 93933 00380 / +91 98859 01225</p>
+    <p class="mt-2">
+      <a href="https://whatsapp.com/channel/0029Vb9GhvcI7BeCHFpbY23w" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline font-medium">
+        <i class="fa-solid fa-bullhorn mr-1"></i> Official WhatsApp Channel
+      </a>
+    </p>
+    <p class="mt-3 text-xs text-slate-500">© 2026 Syed Builds (Hi-Tech Traders). All Rights Reserved.</p>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/918332082360?text=Hello%20Syed%20Builds%20(Hi-Tech%20Traders),%20I%20would%20like%20to%20inquire%20about%20products." target="_blank" rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp"
+     class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-3xl z-50 transition transform hover:scale-110">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Quote List Drawer / Modal -->
+  <div id="cart-modal" class="fixed inset-0 bg-black/50 hidden z-50 flex justify-end">
+    <div class="bg-white w-full max-w-md h-full flex flex-col justify-between p-6 shadow-2xl">
+      <div>
+        <div class="flex justify-between items-center border-b pb-4">
+          <h3 class="text-xl font-bold text-slate-900">Your Inquiry List</h3>
+          <button onclick="toggleCart()" class="text-slate-500 hover:text-slate-800 text-2xl">×</button>
+        </div>
+        <p class="text-xs text-slate-500 mt-2">Add products you need, then send the list directly to Hi-Tech Traders on WhatsApp for today's best price.</p>
+        <div id="cart-items" class="mt-4 space-y-3 max-h-[60vh] overflow-y-auto">
+          <!-- Cart items injected here -->
+        </div>
+      </div>
+
+      <div class="border-t pt-4">
+        <button onclick="sendWhatsAppOrder()" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3.5 rounded-xl shadow-lg flex items-center justify-center gap-2 transition">
+          <i class="fa-brands fa-whatsapp text-xl"></i> Send Inquiry on WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Data & Interactive Script -->
+  <script>
+    const products = [
+      // Cement & Masonry
+      { id: 1, name: "OPC / PPC Grade Cement (50kg Bag)", category: "Cement & Masonry", desc: "High-strength structural & plastering cement for foundations, slabs, and masonry work.", icon: "fa-cubes" },
+      { id: 2, name: "White Cement & Wall Putty", category: "Cement & Masonry", desc: "Smooth acrylic & cement-based wall putty for interior and exterior base coats.", icon: "fa-layer-group" },
+      { id: 3, name: "POP (Plaster of Paris)", category: "Cement & Masonry", desc: "Fine-grade gypsum plaster for false ceilings, punning, and smooth wall finishes.", icon: "fa-trowel-bricks" },
+
+      // Paints & Putty
+      { id: 4, name: "Interior & Exterior Emulsion Paints", category: "Paints & Putty", desc: "Washable, weather-proof emulsions in matte, satin, and luxury sheen finishes.", icon: "fa-fill-drip" },
+      { id: 5, name: "Enamel & Metal/Wood Paints", category: "Paints & Putty", desc: "High-gloss synthetic enamel paints for doors, grills, gates, and railings.", icon: "fa-paint-roller" },
+      { id: 6, name: "Wall & Metal Primers", category: "Paints & Putty", desc: "Alkali-resistant cement primers and anti-corrosive red oxide metal primers.", icon: "fa-bucket" },
+
+      // Painting Tools
+      { id: 7, name: "Paint Brushes (1\" to 5\" Sizes)", category: "Painting Tools", desc: "Fine bristle and synthetic brushes for smooth cutting, edges, and enamel work.", icon: "fa-paintbrush" },
+      { id: 8, name: "Paint Rollers & Extension Poles", category: "Painting Tools", desc: "Microfiber, foam, and texture rollers with heavy-duty frames and trays.", icon: "fa-paint-roller" },
+      { id: 9, name: "Sandpaper, Emery Sheets & Putty Blades", category: "Painting Tools", desc: "Waterproof abrasive sheets, scrapers, masking tape, and drop sheets.", icon: "fa-sheet-plastic" },
+
+      // Thinners & Polish
+      { id: 10, name: "Mineral Turpentine Oil (MTO)", category: "Thinners & Polish", desc: "Pure turpentine for thinning oil-based paints, primers, and cleaning brushes.", icon: "fa-bottle-droplet" },
+      { id: 11, name: "NC, PU & Duco Paint Thinners", category: "Thinners & Polish", desc: "Fast-drying industrial and automotive thinners for spray and wood finishes.", icon: "fa-flask" },
+      { id: 12, name: "Wood Polish, Varnish & Melamine", category: "Thinners & Polish", desc: "Touchwood, PU polish, french polish, and wood stains for furniture protection.", icon: "fa-sparkles" },
+
+      // Nails & Cement Tools
+      { id: 13, name: "Wire Nails & Concrete Steel Nails", category: "Nails & Cement Tools", desc: "All sizes (1\" to 6\") of MS wire nails, hardened concrete nails, and binding wire.", icon: "fa-hammer" },
+      { id: 14, name: "Masonry Trowels (Karni) & Floats", category: "Nails & Cement Tools", desc: "Steel bricklaying trowels, wooden/sponge plastering floats, and margin trowels.", icon: "fa-trowel" },
+      { id: 15, name: "Ghamela (Mortar Pan), Spade & Spirit Level", category: "Nails & Cement Tools", desc: "Heavy-duty iron/plastic mortar pans, shovels, plumb bobs, and measuring tapes.", icon: "fa-screwdriver-wrench" }
+    ];
+
+    let selectedCategory = "All";
+    let quoteList = [];
+
+    function renderProducts() {
+      const grid = document.getElementById("products");
+      const search = document.getElementById("searchInput").value.toLowerCase();
+
+      const filtered = products.filter(p => {
+        const matchesCat = selectedCategory === "All" || p.category === selectedCategory;
+        const matchesSearch = p.name.toLowerCase().includes(search) || p.desc.toLowerCase().includes(search) || p.category.toLowerCase().includes(search);
+        return matchesCat && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full text-center py-12 text-slate-500">No matching products found. Message us on WhatsApp (+91 8332082360) for custom items!</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => `
+        <div class="bg-white rounded-xl border border-slate-200 p-5 flex flex-col justify-between hover:shadow-md transition">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-semibold bg-amber-50 text-amber-700 px-2.5 py-1 rounded-md">${p.category}</span>
+              <i class="fa-solid ${p.icon} text-slate-400 text-lg"></i>
+            </div>
+            <h3 class="font-bold text-lg text-slate-900 mb-2">${p.name}</h3>
+            <p class="text-sm text-slate-600 mb-5">${p.desc}</p>
+          </div>
+          <div class="flex gap-2 pt-3 border-t border-slate-100">
+            <button onclick="addToQuote(${p.id})" class="flex-1 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold py-2.5 px-3 rounded-lg transition">
+              + Add to Quote
+            </button>
+            <a href="https://wa.me/918332082360?text=Hello%20Syed%20Builds%20(Hi-Tech%20Traders),%20what%20is%20the%20price%20for%20${encodeURIComponent(p.name)}?" target="_blank" rel="noopener noreferrer"
+               class="bg-green-50 hover:bg-green-100 text-green-700 border border-green-200 text-xs font-semibold py-2.5 px-3 rounded-lg transition flex items-center justify-center">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+            </a>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function setCategory(cat) {
+      selectedCategory = cat;
+      document.querySelectorAll(".cat-btn").forEach(btn => {
+        if (btn.textContent.trim() === cat || (cat === "All" && btn.textContent.trim() === "All Products")) {
+          btn.className = "cat-btn active bg-slate-900 text-white px-4 py-2 rounded-full text-sm font-semibold transition";
+        } else {
+          btn.className = "cat-btn bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 px-4 py-2 rounded-full text-sm font-semibold transition";
+        }
+      });
+      renderProducts();
+    }
+
+    function filterProducts() {
+      renderProducts();
+    }
+
+    function addToQuote(id) {
+      const item = products.find(p => p.id === id);
+      const existing = quoteList.find(q => q.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        quoteList.push({ ...item, qty: 1 });
+      }
+      updateCartUI();
+    }
+
+    function changeQty(id, delta) {
+      const idx = quoteList.findIndex(q => q.id === id);
+      if (idx > -1) {
+        quoteList[idx].qty += delta;
+        if (quoteList[idx].qty <= 0) quoteList.splice(idx, 1);
+      }
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const count = quoteList.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById("cart-count").textContent = count;
+
+      const container = document.getElementById("cart-items");
+      if (quoteList.length === 0) {
+        container.innerHTML = `<p class="text-slate-400 text-sm text-center py-8">Your quote list is empty. Click "+ Add to Quote" on any product.</p>`;
+        return;
+      }
+
+      container.innerHTML = quoteList.map(item => `
+        <div class="flex justify-between items-center bg-slate-50 p-3 rounded-lg border border-slate-200">
+          <div class="pr-2">
+            <p class="font-semibold text-sm text-slate-800">${item.name}</p>
+            <p class="text-xs text-slate-500">${item.category}</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="changeQty(${item.id}, -1)" class="w-7 h-7 bg-white border rounded font-bold">-</button>
+            <span class="text-sm font-bold w-5 text-center">${item.qty}</span>
+            <button onclick="changeQty(${item.id}, 1)" class="w-7 h-7 bg-white border rounded font-bold">+</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function toggleCart() {
+      document.getElementById("cart-modal").classList.toggle("hidden");
+    }
+
+    function sendWhatsAppOrder() {
+      if (quoteList.length === 0) {
+        window.open("https://wa.me/918332082360?text=Hello%20Syed%20Builds%20(Hi-Tech%20Traders),%20I%20need%20a%20quote%20for%20materials.", "_blank");
+        return;
+      }
+      let message = "Hello *Syed Builds (Hi-Tech Traders - Banjara Hills)*, please share your best rates for the following items:\n\n";
+      quoteList.forEach((item, index) => {
+        message += `${index + 1}. ${item.name} — Qty: ${item.qty}\n`;
+      });
+      message += "\nLocation: ";
+      window.open(`https://wa.me/918332082360?text=${encodeURIComponent(message)}`, "_blank");
+    }
+
+    renderProducts();
+    updateCartUI();
+  </script>
+</body>
+</html>
